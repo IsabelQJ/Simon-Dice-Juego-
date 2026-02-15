@@ -4,7 +4,7 @@ Un juego de memoria clásico estilo "Simón Dice" desarrollado con **Flutter** y
 
 ## Capturas de Pantalla
 
-| <img src="assets/capturas/inicio.jpeg" width="200"> | <img src="assets/capturas/lose.jpeg" width="200"> | <img src="assets/capturas/horizontal.jpeg" width="300"> |
+<img src="assets/capturas/inicio.jpeg" width="200">  <img src="assets/capturas/lose.jpeg" width="200">  <img src="assets/capturas/horizontal.jpeg" width="300"> 
 
 ## Descripción del Proyecto
 
