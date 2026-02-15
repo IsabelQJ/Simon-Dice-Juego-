@@ -4,14 +4,6 @@ Un juego de memoria clásico estilo "Simón Dice" desarrollado con **Flutter** y
 
 ## Capturas de Pantalla
 
-<p align="center">
-  <img src="assets/capturas/inicio.jpeg" width="30%" />
-  <img src="assets/capturas/lose.jpeg" width="30%" />
-  <img src="assets/capturas/horizontal.jpeg" width="30%" />
-</p>
-
-| Pantalla Principal | Game Over | Modo Horizontal |
-|:---:|:---:|:---:|
 | <img src="assets/capturas/inicio.jpeg" width="200"> | <img src="assets/capturas/lose.jpeg" width="200"> | <img src="assets/capturas/horizontal.jpeg" width="300"> |
 
 ## Descripción del Proyecto
