@@ -1,13 +1,12 @@
-# 🎮 Simón Dice - Flutter Game
+# Simón Dice - Flutter Game
 
 Un juego de memoria clásico estilo "Simón Dice" desarrollado con **Flutter** y **Dart**. El proyecto demuestra el uso de gestión de estados, lógica asíncrona, reproducción de audio y diseño adaptativo (Responsive Design).
 
-## 📸 Capturas de Pantalla
+## Capturas de Pantalla
 
-| Inicio del Juego | Jugando (Brillo) | Game Over / Horizontal |
-|:----------------:|:----------------:|:----------------------:|
-| ![Inicio](capturas/inicio.jpeg) | ![Horizontal](horizontal.png) | ![GameOver](capturas/lose.jpeg) |
-
+![Pantalla principal](assets/capturas/inicio.jpeg)
+![Pantalla de perder](assets/capturas/lose.jpeg)
+![Pantalla en horizontal](assets/capturas/horizontal.jpeg)
 
 ## Descripción del Proyecto
 
@@ -20,7 +19,7 @@ El objetivo del juego es memorizar y repetir una secuencia de colores y sonidos 
 * **Diseño Adaptativo:** Uso de `OrientationBuilder` para reorganizar la interfaz en modo Vertical (Portrait) y Horizontal (Landscape).
 * **Arquitectura Limpia:** Código organizado en carpetas (`models`, `screens`, `widgets`) para separar la lógica de la interfaz.
 
-## 🛠 Tecnologías Usadas
+## Tecnologías Usadas
 
 Este proyecto fue creado utilizando las siguientes herramientas y widgets:
 
