@@ -175,7 +175,6 @@ class _SimonGamePageState extends State<SimonGamePage> {
               Expanded(
                 child: Row(
                   children: [
-                    // AQUÍ USAMOS TU NUEVO WIDGET SEPARADO
                     SimonButton(
                       index: 0,
                       colorBase: GameConfig.baseColors[0],
